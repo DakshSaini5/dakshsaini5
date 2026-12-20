@@ -32,13 +32,6 @@ Currently focused on strengthening my problem-solving skills, exploring open-sou
 - Building full-stack applications with React and Node.js.
 - Exploring AI integration in modern applications.
 - Contributing to open-source projects.
-
-### GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true)
-
 ---
 
 *"Good code solves problems. Great code makes the next developer's job easier."*
